@@ -1,0 +1,4 @@
+split,transactions,fraud,fraud_percent
+train,1296675,7506,0.5789
+test,555719,2145,0.386
+total,1852394,9651,0.521
